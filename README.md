@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,841 · **Forks**: 7,332 · **Open issues**: 0 · **Contributors**: 270
+- **Stars**: 12,842 · **Forks**: 7,330 · **Open issues**: 0 · **Contributors**: 270
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 367 · **Open PRs**: 268 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2782
+- **Releases**: 0 · **Merged PRs**: 367 · **Open PRs**: 271 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2782
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 7 | 22 | 0 | 0 | 15 |
-| last60d | 2026-10-07 | 0 | 18 | 37 | 0 | 0 | 25 |
-| 90d | 2026-09-07 | 0 | 28 | 43 | 0 | 0 | 48 |
-| last180d | 2026-06-09 | 0 | 66 | 52 | 0 | 0 | 79 |
-| 360d | 2025-12-11 | 0 | 103 | 68 | 0 | 0 | 111 |
-| last720d | 2024-12-16 | 0 | 181 | 79 | 0 | 0 | 179 |
+| 30d | 2026-11-08 | 0 | 5 | 25 | 0 | 0 | 10 |
+| last60d | 2026-10-09 | 0 | 18 | 39 | 0 | 0 | 25 |
+| 90d | 2026-09-09 | 0 | 28 | 46 | 0 | 0 | 46 |
+| last180d | 2026-06-11 | 0 | 64 | 54 | 0 | 0 | 79 |
+| 360d | 2025-12-13 | 0 | 103 | 71 | 0 | 0 | 105 |
+| last720d | 2024-12-18 | 0 | 181 | 82 | 0 | 0 | 179 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for zookeeper lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:31:47Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:11:01Z._
