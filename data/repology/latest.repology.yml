@@ -1,3 +1,17 @@
+- repo: homebrew
+  srcname: zookeeper
+  visiblename: zookeeper
+  version: 3.10.0
+  origversion: null
+  status: newest
+  summary: Centralized server for distributed coordination of services
+- repo: homebrew
+  srcname: zookeeper
+  visiblename: zookeeper
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Centralized server for distributed coordination of services
 - repo: aur
   srcname: libzookeeper-git
   binname: libzookeeper-git
@@ -10,13 +24,6 @@
     - jincikang@aur
   licenses:
     - Apache
-- repo: homebrew
-  srcname: zookeeper
-  visiblename: zookeeper
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Centralized server for distributed coordination of services
 - repo: debian_14
   subrepo: forky/main
   srcname: zookeeper
@@ -131,13 +138,6 @@
     - Apache-2.0
   categories:
     - sys-cluster
-- repo: homebrew
-  srcname: zookeeper
-  visiblename: zookeeper
-  version: 3.10.0
-  origversion: null
-  status: newest
-  summary: Centralized server for distributed coordination of services
 - repo: kali_rolling
   subrepo: main
   srcname: zookeeper
@@ -271,15 +271,6 @@
   licenses:
     - Apache License
 - repo: slackbuilds
-  srcname: libraries/libzookeeper
-  visiblename: libraries/libzookeeper
-  version: 3.4.6
-  origversion: null
-  status: outdated
-  categories:
-    - libraries
-  vulnerable: true
-- repo: slackbuilds
   srcname: system/zookeeper
   visiblename: system/zookeeper
   version: 3.4.10
@@ -287,6 +278,15 @@
   status: outdated
   categories:
     - system
+  vulnerable: true
+- repo: haikuports_master
+  srcname: haiku-apps/zookeeper
+  visiblename: haiku-apps/zookeeper
+  version: 2.1.1
+  origversion: null
+  status: outdated
+  categories:
+    - haiku-apps
   vulnerable: true
 - repo: altsisyphus
   srcname: apache-zookeeper
@@ -325,19 +325,6 @@
   status: outdated
   summary: Apache zookeeper Installation
   vulnerable: true
-- repo: freebsd
-  srcname: devel/zookeeper
-  binname: zookeeper
-  visiblename: devel/zookeeper
-  version: 3.8.3
-  origversion: 3.8.3_3
-  status: outdated
-  summary: Coordination Service for Distributed Applications
-  maintainers:
-    - ports@freebsd.org
-  categories:
-    - devel
-  vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
   srcname: zookeeper
@@ -362,6 +349,19 @@
     - tmancill@debian.org
   categories:
     - net
+  vulnerable: true
+- repo: freebsd
+  srcname: devel/zookeeper
+  binname: zookeeper
+  visiblename: devel/zookeeper
+  version: 3.8.3
+  origversion: 3.8.3_3
+  status: outdated
+  summary: Coordination Service for Distributed Applications
+  maintainers:
+    - ports@freebsd.org
+  categories:
+    - devel
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye-security/main
@@ -526,15 +526,6 @@
   categories:
     - devel
   vulnerable: true
-- repo: haikuports_master
-  srcname: haiku-apps/zookeeper
-  visiblename: haiku-apps/zookeeper
-  version: 2.1.1
-  origversion: null
-  status: outdated
-  categories:
-    - haiku-apps
-  vulnerable: true
 - repo: liguros_stable
   srcname: sys-cluster/zookeeper-bin
   visiblename: sys-cluster/zookeeper-bin
@@ -564,31 +555,6 @@
     - Apache-2.0
   categories:
     - sys-cluster
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: zookeeper
-  binnames:
-    - libzookeeper-java
-    - zookeeper
-    - zookeeperd
-    - libzookeeper-java-doc
-    - libzookeeper-mt2
-    - libzookeeper-st2
-    - libzookeeper-mt-dev
-    - libzookeeper-st-dev
-    - zookeeper-bin
-    - python3-zookeeper
-  visiblename: zookeeper
-  version: 3.9.3
-  origversion: 3.9.3-1+deb13u1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - james.page@ubuntu.com
-    - tmancill@debian.org
-  categories:
-    - net
   vulnerable: true
 - repo: liguros_stable
   srcname: sys-cluster/zookeeper-bin
@@ -687,6 +653,19 @@
   licenses:
     - Apache-2.0
   vulnerable: true
+- repo: nix_stable_26_11
+  srcname: zookeeper
+  visiblename: zookeeper
+  version: 3.9.5
+  origversion: null
+  status: outdated
+  summary: Apache Zookeeper
+  maintainers:
+    - nathan@nathan.gs
+    - dd@crosstwine.com
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: nix_unstable
   srcname: zookeeper
   visiblename: zookeeper
@@ -699,6 +678,15 @@
     - dd@crosstwine.com
   licenses:
     - Apache-2.0
+  vulnerable: true
+- repo: slackbuilds
+  srcname: libraries/libzookeeper
+  visiblename: libraries/libzookeeper
+  version: 3.4.6
+  origversion: null
+  status: outdated
+  categories:
+    - libraries
   vulnerable: true
 - repo: openeuler_20_03_lts_sp3
   srcname: apache-zookeeper
@@ -717,20 +705,6 @@
   visiblename: zookeeper
   version: 3.6.1
   origversion: 3.6.1-2.6.oe2003sp4
-  status: outdated
-  summary: High-performance coordination service for distributed applications.
-  licenses:
-    - Apache-2.0 and OpenSSL and SSLeay and MIT and BSD
-  categories:
-    - Applications/Databases
-  vulnerable: true
-- repo: openeuler_22_03_lts_sp1
-  srcname: zookeeper
-  binnames:
-    - zookeeper
-  visiblename: zookeeper
-  version: 3.6.2
-  origversion: 3.6.2-2.4.oe2203sp1
   status: outdated
   summary: High-performance coordination service for distributed applications.
   licenses:
@@ -874,6 +848,31 @@
   vulnerable: true
 - repo: parrot
   subrepo: parrot-updates/main
+  srcname: zookeeper
+  binnames:
+    - libzookeeper-java
+    - zookeeper
+    - zookeeperd
+    - libzookeeper-java-doc
+    - libzookeeper-mt2
+    - libzookeeper-st2
+    - libzookeeper-mt-dev
+    - libzookeeper-st-dev
+    - zookeeper-bin
+    - python3-zookeeper
+  visiblename: zookeeper
+  version: 3.9.3
+  origversion: 3.9.3-1+deb13u1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - james.page@ubuntu.com
+    - tmancill@debian.org
+  categories:
+    - net
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
   srcname: zookeeper
   binnames:
     - libzookeeper-java
