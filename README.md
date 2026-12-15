@@ -14,12 +14,12 @@ x install zookeeper
 
 ## Code insight
 
-Total: **195,605** lines of code across **1112** files in the top 5 languages.
+Total: **195,664** lines of code across **1112** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Java | 128,957 | 43,216 | 24,748 | 952 |
-| Json | 13,502 | 0 | 1 | 11 |
+| Json | 13,561 | 0 | 1 | 11 |
 | Cpp | 12,979 | 3,530 | 2,029 | 38 |
 | C | 10,872 | 1,513 | 1,392 | 16 |
 | Tsx | 7,750 | 1,780 | 874 | 95 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,848 · **Forks**: 7,329 · **Open issues**: 0 · **Contributors**: 270
+- **Stars**: 12,850 · **Forks**: 7,329 · **Open issues**: 0 · **Contributors**: 270
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 367 · **Open PRs**: 280 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2782
+- **Releases**: 0 · **Merged PRs**: 368 · **Open PRs**: 279 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2783
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 4 | 30 | 0 | 0 | 7 |
-| last60d | 2026-10-15 | 0 | 15 | 47 | 0 | 0 | 22 |
-| 90d | 2026-09-15 | 0 | 26 | 52 | 0 | 0 | 37 |
-| last180d | 2026-06-17 | 0 | 63 | 63 | 0 | 0 | 75 |
-| 360d | 2025-12-19 | 0 | 101 | 80 | 0 | 0 | 102 |
-| last720d | 2024-12-24 | 0 | 181 | 91 | 0 | 0 | 178 |
+| 30d | 2026-11-15 | 0 | 5 | 28 | 0 | 0 | 8 |
+| last60d | 2026-10-16 | 0 | 16 | 45 | 0 | 0 | 23 |
+| 90d | 2026-09-16 | 0 | 27 | 51 | 0 | 0 | 38 |
+| last180d | 2026-06-18 | 0 | 64 | 62 | 0 | 0 | 76 |
+| 360d | 2025-12-20 | 0 | 102 | 79 | 0 | 0 | 103 |
+| last720d | 2024-12-25 | 0 | 182 | 90 | 0 | 0 | 179 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for zookeeper lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:23:12Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:24:35Z._
