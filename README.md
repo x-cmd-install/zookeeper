@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 5 | 28 | 0 | 0 | 8 |
-| last60d | 2026-10-16 | 0 | 16 | 45 | 0 | 0 | 23 |
-| 90d | 2026-09-16 | 0 | 27 | 51 | 0 | 0 | 38 |
-| last180d | 2026-06-18 | 0 | 64 | 62 | 0 | 0 | 76 |
-| 360d | 2025-12-20 | 0 | 102 | 79 | 0 | 0 | 103 |
-| last720d | 2024-12-25 | 0 | 182 | 90 | 0 | 0 | 179 |
+| 30d | 2026-11-16 | 0 | 5 | 28 | 0 | 0 | 8 |
+| last60d | 2026-10-17 | 0 | 16 | 45 | 0 | 0 | 23 |
+| 90d | 2026-09-17 | 0 | 26 | 50 | 0 | 0 | 38 |
+| last180d | 2026-06-19 | 0 | 64 | 62 | 0 | 0 | 76 |
+| 360d | 2025-12-21 | 0 | 102 | 79 | 0 | 0 | 103 |
+| last720d | 2024-12-26 | 0 | 182 | 90 | 0 | 0 | 179 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for zookeeper lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:24:35Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:22:56Z._
