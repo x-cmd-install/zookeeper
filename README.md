@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,850 · **Forks**: 7,329 · **Open issues**: 0 · **Contributors**: 270
+- **Stars**: 12,852 · **Forks**: 7,331 · **Open issues**: 0 · **Contributors**: 270
 
 ## Totals (cumulative)
 
@@ -52,12 +52,26 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 5 | 28 | 0 | 0 | 8 |
-| last60d | 2026-10-17 | 0 | 16 | 45 | 0 | 0 | 23 |
-| 90d | 2026-09-17 | 0 | 26 | 50 | 0 | 0 | 38 |
-| last180d | 2026-06-19 | 0 | 64 | 62 | 0 | 0 | 76 |
-| 360d | 2025-12-21 | 0 | 102 | 79 | 0 | 0 | 103 |
-| last720d | 2024-12-26 | 0 | 182 | 90 | 0 | 0 | 179 |
+| 30d | 2026-11-17 | 0 | 5 | 28 | 0 | 0 | 8 |
+| last60d | 2026-10-18 | 0 | 16 | 45 | 0 | 0 | 23 |
+| 90d | 2026-09-18 | 0 | 26 | 50 | 0 | 0 | 38 |
+| last180d | 2026-06-20 | 0 | 64 | 62 | 0 | 0 | 76 |
+| 360d | 2025-12-22 | 0 | 102 | 79 | 0 | 0 | 103 |
+| last720d | 2024-12-27 | 0 | 182 | 90 | 0 | 0 | 179 |
+
+## Distribution status
+
+Reported by **81** distros on [repology.org](https://repology.org/project/zookeeper). **4** are ✅ on the latest upstream release, **67** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.9.7` | ⚠️ outdated |
+| Debian 14 | `3.9.7` | ⚠️ outdated |
+| Debian 13 | `3.9.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.9.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.9.1` | ⚠️ outdated |
+| Homebrew | `3.10.0` | ✅ latest |
+| Nix unstable | `3.9.5` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +82,4 @@ Install metadata for zookeeper lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:22:56Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:46:12Z._
