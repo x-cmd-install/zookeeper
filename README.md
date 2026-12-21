@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,855 · **Forks**: 7,334 · **Open issues**: 0 · **Contributors**: 271
+- **Stars**: 12,857 · **Forks**: 7,334 · **Open issues**: 0 · **Contributors**: 271
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 4 | 28 | 0 | 0 | 10 |
-| last60d | 2026-10-21 | 0 | 18 | 43 | 0 | 0 | 25 |
-| 90d | 2026-09-21 | 0 | 28 | 51 | 0 | 0 | 40 |
-| last180d | 2026-06-23 | 0 | 63 | 63 | 0 | 0 | 78 |
-| 360d | 2025-12-25 | 0 | 103 | 80 | 0 | 0 | 105 |
-| last720d | 2024-12-30 | 0 | 184 | 91 | 0 | 0 | 181 |
+| 30d | 2026-11-21 | 0 | 3 | 28 | 0 | 0 | 3 |
+| last60d | 2026-10-22 | 0 | 18 | 42 | 0 | 0 | 23 |
+| 90d | 2026-09-22 | 0 | 28 | 51 | 0 | 0 | 38 |
+| last180d | 2026-06-24 | 0 | 63 | 63 | 0 | 0 | 76 |
+| 360d | 2025-12-26 | 0 | 103 | 80 | 0 | 0 | 105 |
+| last720d | 2024-12-31 | 0 | 184 | 91 | 0 | 0 | 181 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for zookeeper lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:58:48Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:35:07Z._
