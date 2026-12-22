@@ -14,11 +14,11 @@ x install zookeeper
 
 ## Code insight
 
-Total: **195,892** lines of code across **1112** files in the top 5 languages.
+Total: **195,917** lines of code across **1112** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 129,185 | 43,241 | 24,776 | 952 |
+| Java | 129,210 | 43,242 | 24,783 | 952 |
 | Json | 13,561 | 0 | 1 | 11 |
 | Cpp | 12,979 | 3,530 | 2,029 | 38 |
 | C | 10,872 | 1,513 | 1,392 | 16 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,857 · **Forks**: 7,334 · **Open issues**: 0 · **Contributors**: 271
+- **Stars**: 12,859 · **Forks**: 7,335 · **Open issues**: 0 · **Contributors**: 272
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 370 · **Open PRs**: 280 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2785
+- **Releases**: 0 · **Merged PRs**: 371 · **Open PRs**: 279 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 2786
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 3 | 28 | 0 | 0 | 3 |
-| last60d | 2026-10-22 | 0 | 18 | 42 | 0 | 0 | 23 |
-| 90d | 2026-09-22 | 0 | 28 | 51 | 0 | 0 | 38 |
-| last180d | 2026-06-24 | 0 | 63 | 63 | 0 | 0 | 76 |
-| 360d | 2025-12-26 | 0 | 103 | 80 | 0 | 0 | 105 |
-| last720d | 2024-12-31 | 0 | 184 | 91 | 0 | 0 | 181 |
+| 30d | 2026-11-22 | 0 | 3 | 28 | 0 | 0 | 4 |
+| last60d | 2026-10-23 | 0 | 18 | 42 | 0 | 0 | 24 |
+| 90d | 2026-09-23 | 0 | 29 | 49 | 0 | 0 | 39 |
+| last180d | 2026-06-25 | 0 | 61 | 62 | 0 | 0 | 77 |
+| 360d | 2025-12-27 | 0 | 104 | 79 | 0 | 0 | 106 |
+| last720d | 2025-01-01 | 0 | 185 | 90 | 0 | 0 | 182 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for zookeeper lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:35:07Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:44:13Z._
